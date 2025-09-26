@@ -172,14 +172,14 @@ cd caminho/para/o/projeto/heart
 
 ```bash
 # Criar ambiente virtual
-python -m venv medvision_env
+python -m venv .env
 
 # Ativar ambiente virtual
 # Windows:
-medvision_env\Scripts\activate
+.env\Scripts\activate
 
 # macOS/Linux:
-source medvision_env/bin/activate
+source .env/bin/activate
 
 # Instalar dependências
 pip install -r app/requirements.txt
@@ -421,8 +421,8 @@ As 18 variáveis foram selecionadas por sua relevância direta para doenças car
 pip install streamlit
 
 # Ou reativar ambiente virtual
-source medvision_env/bin/activate  # macOS/Linux
-medvision_env\Scripts\activate     # Windows
+source .env/bin/activate  # macOS/Linux
+.env\Scripts\activate     # Windows
 ```
 
 #### ❌ **Erro: "No module named 'pandas'"**
@@ -520,7 +520,6 @@ O código desenvolvido está disponível para uso educacional e de pesquisa.
 - **CDC** - Centers for Disease Control and Prevention pelo dataset BRFSS 2020
 - **Comunidade Streamlit** - Framework excepcional para aplicações de dados
 - **Comunidade Python** - Bibliotecas de análise de dados e machine learning
-- **Kaggle** - Plataforma para disponibilização do dataset processado
 
 ---
 
