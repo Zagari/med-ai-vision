@@ -38,6 +38,7 @@ Não deve ser utilizado para diagnóstico médico real.
 
 ---
 
+
 ## 📄 Licença
 
 Este projeto está licenciado sob a **Licença MIT**.  
