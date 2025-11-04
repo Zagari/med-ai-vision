@@ -217,6 +217,7 @@ Os modelos desenvolvidos servem apenas para fins educacionais e de demonstraçã
 - **Renan de Assis Torres - RM 3685131**
 
 **Instituição**: FIAP - Pós-Graduação em Inteligência Artificial para Devs
+
 **Disciplina**: Tech Challenge IADT - Fase 1
 
 ---
