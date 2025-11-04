@@ -23,19 +23,19 @@ Este projeto demonstra a aplicação prática de técnicas de Ciência de Dados 
 ```
 medvision-ai/
 │
-├── analise exploratoria/          # Análises exploratórias dos conjuntos de dados
-│   ├── 01-heart_303/             # Dataset cardiovascular (303 registros)
-│   ├── 02-diabetes/              # Dataset de diabetes (app Streamlit)
-│   ├── 03-heart-Streamlit/       # Visualização interativa de dados cardiovasculares
-│   └── 04-heart-JupyterNotebook/ # Análise exploratória em Jupyter Notebook
+├── analise exploratoria/         # Análises exploratórias dos conjuntos de dados
+│   ├── 01-heart_303/             # Primeira Tentativa: Dataset cardiovascular (303 registros)
+│   ├── 02-diabetes/              # Segunda Tentativa: Dataset de diabetes (app Streamlit)
+│   ├── 03-heart-Streamlit/       # Terceira Tentativa: Visualização interativa de dados cardiovasculares
+│   └── 04-heart-JupyterNotebook/ # Mesma base com Notebook: Análise exploratória em Jupyter Notebook
 │
 ├── data/                          # Conjuntos de dados processados
-│   ├── data_processed.csv        # Dados processados
-│   └── heart_2020_cleaned.csv    # Dados cardiovasculares limpos
+│   ├── data_processed.csv         # Dados processados
+│   └── heart_2020_cleaned.csv     # Dados cardiovasculares limpos
 │
 ├── notebooks_modelos/             # Notebooks de treinamento e validação
 │   ├── tech_challenge_modelos.ipynb  # Notebook principal de modelagem
-│   └── modelos_salvos/           # Modelos treinados salvos
+│   └── modelos_salvos/            # Modelos treinados salvos
 │       ├── modelo_knn_final.joblib
 │       ├── modelo_logreg_final.joblib
 │       └── modelo_svm_final.joblib
@@ -195,7 +195,7 @@ Todo o código desenvolvido neste projeto está disponível publicamente em:
 - Notebooks comentados e documentados
 
 ### Vídeo Demonstrativo
-🎥 **[LINK DO VÍDEO]** _(a ser adicionado)_
+🎥 **[LINK DO VÍDEO]** [https://www.youtube.com/watch?v=m_EQbtASt_U](https://www.youtube.com/watch?v=m_EQbtASt_U)
 
 ---
 
@@ -210,12 +210,11 @@ Os modelos desenvolvidos servem apenas para fins educacionais e de demonstraçã
 
 ## 👥 Equipe
 
-- **Diego**
-- **Drika**
-- **Raiche**
-- **Renan**
-- **Zagari**
-
+- **Adriana Martins de Souza - RM 368050**
+- **Diego Oliveira da Silva RM 367964**
+- **Eduardo Nicola F. Zagari - RM 368021**
+- **Rodrigo Raiche - RM 367254**
+- **Renan de Assis Torres - RM 3685131
 **Instituição**: FIAP - Pós-Graduação em Inteligência Artificial para Devs
 **Disciplina**: Tech Challenge IADT - Fase 1
 
@@ -224,8 +223,6 @@ Os modelos desenvolvidos servem apenas para fins educacionais e de demonstraçã
 ## 📄 Licença
 
 Este projeto está licenciado sob a **MIT License** - veja o arquivo [LICENSE](LICENSE) para detalhes.
-
-Copyright (c) 2025 Nicola Zagari
 
 ---
 
