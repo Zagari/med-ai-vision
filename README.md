@@ -214,7 +214,8 @@ Os modelos desenvolvidos servem apenas para fins educacionais e de demonstraçã
 - **Diego Oliveira da Silva RM 367964**
 - **Eduardo Nicola F. Zagari - RM 368021**
 - **Rodrigo Raiche - RM 367254**
-- **Renan de Assis Torres - RM 3685131
+- **Renan de Assis Torres - RM 3685131**
+
 **Instituição**: FIAP - Pós-Graduação em Inteligência Artificial para Devs
 **Disciplina**: Tech Challenge IADT - Fase 1
 
